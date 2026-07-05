@@ -1,0 +1,40 @@
+﻿# File 03 – Ảnh chụp màn hình cuộc trò chuyện với Antigravity
+
+## Hướng dẫn nộp bài
+
+Theo yêu cầu của đề bài:
+
+> **Sau khi dán Prompt (File 01) vào Antigravity và nhận kết quả (File 02), bạn chụp ảnh màn hình cuộc trò chuyện và đính kèm vào đây.**
+
+---
+
+## Cách thực hiện
+
+1. Mở giao diện **Antigravity** (IDE hoặc trình duyệt).
+2. Dán nội dung **File1.md** (Prompt) vào ô chat.
+3. Nhận kết quả phân tích từ AI (tương tự nội dung **File2.md**).
+4. **Chụp màn hình** toàn bộ cửa sổ cuộc trò chuyện (bao gồm cả phần Prompt và kết quả trả về).
+5. Lưu ảnh chụp màn hình vào thư mục này với tên `screenshot_conversation.png`.
+6. Đính kèm ảnh vào file này theo cú pháp Markdown:
+
+```markdown
+![Ảnh chụp màn hình cuộc trò chuyện](./screenshot_conversation.png)
+```
+
+---
+
+## Ảnh chụp màn hình
+
+> *(Đặt ảnh chụp màn hình vào đây sau khi hoàn thành)*
+
+<!-- Thay thế dòng dưới bằng ảnh thực tế của bạn -->
+<!-- ![Ảnh chụp màn hình cuộc trò chuyện](./screenshot_conversation.png) -->
+
+---
+
+## Ghi chú
+
+- File này là **File 03** trong bộ 3 file nộp bài:
+  - `File1.md` – Prompt gốc (bài toán eKYC ABC Bank)
+  - `File2.md` – Kết quả phân tích do AI tạo ra
+  - `File3.md` – Ảnh chụp màn hình cuộc trò chuyện *(file này)*
